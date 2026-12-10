@@ -28,7 +28,7 @@
 static inline int tl_framerate_target(int asked, int max)
 {
     if (max < 1) max = 1;
-    int target = (asked >= 60) ? max : 60;   /* on: the display's maximum; off: 60 */
+    int target = (asked >= 60) ? max : 30;   /* on: the display's maximum; off: 60 */
     if (target > max) target = max;         /* never faster than the screen */
     if (target < 1) target = 1;
     return target;
